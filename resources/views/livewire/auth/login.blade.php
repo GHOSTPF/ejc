@@ -1,6 +1,6 @@
 <x-layouts.auth>
     <div class="flex flex-col gap-6">
-        <x-auth-header :title="__('Login')" :description="__('Use seu email e senha para fazer login')" />
+        <x-auth-header :title="__('Seja Bem-Vindo')" :description="__('Use seu email e senha para fazer login')" />
 
         <!-- Session Status -->
         <x-auth-session-status class="text-center" :status="session('status')" />

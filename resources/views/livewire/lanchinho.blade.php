@@ -125,8 +125,8 @@
                             <td style="padding: 16px 24px;">R$ {{ number_format($item->valor, 2, ',', '.') }}</td>
                             <td style="padding: 16px 24px;">{{ $item->descricao }}</td>
                             <td style="padding: 16px 24px; white-space: nowrap;">
-                                <flux:button icon="pen" variant="edit" wire:click="edit({{ $item->id }})"></flux:button>
-                                <flux:button icon="trash" variant="remove" wire:click="delete({{ $item->id }})"></flux:button>
+                                <flux:button icon="pen" variant="ghost" wire:click="edit({{ $item->id }})"></flux:button>
+                                <flux:button icon="trash" variant="ghost" wire:click="delete({{ $item->id }})"></flux:button>
                             </td>
                         </tr>
                     @endforeach
@@ -150,8 +150,8 @@
                     <li style="padding:12px 24px; background:#1a1d23; border-bottom:1px solid #1c1f26; color:#e5e7eb; display:flex; justify-content:space-between; align-items:center;">
                         <span>{{ $n->texto }}</span>
                         <span style="white-space:nowrap;">
-                            <flux:button icon="pen" variant="edit" wire:click="editNote({{ $n->id }})"></flux:button>
-                            <flux:button icon="trash" variant="remove" wire:click="deleteNote({{ $n->id }})"></flux:button>
+                            <flux:button icon="pen" variant="ghost" wire:click="editNote({{ $n->id }})"></flux:button>
+                            <flux:button icon="trash" variant="ghost" wire:click="deleteNote({{ $n->id }})"></flux:button>
                         </span>
                     </li>
                 @endforeach
@@ -185,8 +185,8 @@
                             <td style="padding: 16px 24px;">{{ $e->item }}</td>
                             <td style="padding: 16px 24px;">{{ $e->quantidade }}</td>
                             <td style="padding: 16px 24px; white-space:nowrap;">
-                                <flux:button icon="pen" variant="edit" wire:click="editStock({{ $e->id }})"></flux:button>
-                                <flux:button icon="trash" variant="remove" wire:click="deleteStock({{ $e->id }})"></flux:button>
+                                <flux:button icon="pen" variant="ghost" wire:click="editStock({{ $e->id }})"></flux:button>
+                                <flux:button icon="trash" variant="ghost" wire:click="deleteStock({{ $e->id }})"></flux:button>
                             </td>
                         </tr>
                     @endforeach
